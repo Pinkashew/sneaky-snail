@@ -5,8 +5,14 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: cc64d9d2b93fb554e891fc44f8c7fc8c
+  - enabled: 1
+    path: Assets/Scenes/Alleyway.unity
+    guid: 107267a251e030c42989c2ffbc08ced0
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
